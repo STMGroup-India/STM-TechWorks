@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Privacy Policy – MyVahan | STM TechWorks</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../legal.css"></head><body>
+<header class="lg-head"><div class="lg-wrap"><a class="lg-logo" href="../../"><svg class="logo-icon" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="lg" x1="0" y1="0" x2="36" y2="36"><stop offset="0%" stop-color="#2563eb"/><stop offset="100%" stop-color="#0891b2"/></linearGradient></defs><text x="4" y="28" font-family="monospace" font-size="28" font-weight="bold" fill="url(#lg)">&lt;/&gt;</text></svg><span>STM TechWorks<small>A Division of STM Group</small></span></a>
+<nav><a href="../../grid-india/">Grid India Motorsports</a><a href="../../legal/">Legal</a></nav></div></header>
+<main class="lg-wrap lg-main">
+
+<h1>Privacy Policy – MyVahan</h1><p class="muted">Last updated: 14 December 2026</p>
+<p>MyVahan ("the app") tracks fuel, service, running costs, documents and trips for your vehicles. It is published by STM Group India ("we"). This policy explains what the app collects, where it is kept and who receives it. MyVahan is not affiliated with MoRTH, VAHAN or mParivahan.</p>
+
+<h2>Your account</h2>
+<p>You sign in with Google through <b>Firebase Authentication</b> (a Google service). Firebase receives your name, email address and Google account ID so the app knows which records are yours.</p>
+
+<h2>Data stored in the cloud (Google Cloud Firestore)</h2>
+<p>To sync between your devices, these records are stored in Google's Cloud Firestore under your account:</p>
+<ul>
+<li>Vehicles: name, make, model, registration number, fuel type, tank size, purchase date and starting odometer.</li>
+<li>Fuel fill-ups, service records (including parts and costs), other expenses, and when the next service is due (date or odometer).</li>
+<li>Document details: type (RC, insurance, PUC, licence, invoice, other), your label, file names and sizes, and expiry date. <b>Not the document pictures themselves</b> – see below.</li>
+<li>Trips: start and end place names, distance, duration, running and idle time, top speed and a simplified route line.</li>
+<li>Saved places (such as Home or Work): the name you give and its location.</li>
+</ul>
+<p>Security rules let only you read your records. If you share a vehicle using an invite code, the people who join can see and edit that vehicle and its fuel, service, expense and document records, and can see your name and email. They cannot see your trips or places.</p>
+
+<h2>Location and trip recording (optional)</h2>
+<ul>
+<li>Trips are recorded only if you link a vehicle to your car's Bluetooth from the Trips screen.</li>
+<li>Once linked, <b>the app collects precise location in the background to record a drive automatically when your phone connects to the car, even when the app is closed or not in use</b>. A "Recording trip" notification is shown the whole time. Recording stops when the car disconnects.</li>
+<li>The app uses Bluetooth ("Nearby devices") only to list your paired devices and to know when the linked car connects or disconnects.</li>
+<li>Raw GPS points are kept only on your phone and deleted after the trip is summarised. Only the summary and simplified route listed above are uploaded.</li>
+<li>The start and end points are sent to Android's geocoder (provided by Google) to get place names.</li>
+<li>You can stop trip recording by unlinking the car or removing the location permission in Android Settings.</li>
+</ul>
+
+<h2>Data kept only on your phone</h2>
+<ul>
+<li>Pictures and PDFs of your documents and bills.</li>
+<li>Receipt and pump-display scans: text is read on the phone by Google ML Kit's on-device model; the photo is not uploaded.</li>
+<li>App settings and the linked car.</li>
+</ul>
+<p>Android cloud backup is turned off for the app.</p>
+
+<h2>Backups and exports (your choice)</h2>
+<ul>
+<li><b>Backup file</b> – saves a zip of your documents and bill pictures to wherever you choose.</li>
+<li><b>Back up to Google Drive automatically</b> (optional, Android) – with your permission (<code>drive.appdata</code>) the app stores the same zip in a hidden app folder in <b>your own</b> Google Drive. The app cannot see your other Drive files, and we cannot access the backup.</li>
+<li>CSV export, the history report PDF and trip pictures are created on the phone and go only where you send them through the share sheet. Trip pictures hide the first and last 300 m of the route by default.</li>
+</ul>
+
+<h2>Crash reports</h2>
+<p>The Android app sends crash and error reports to <b>Firebase Crashlytics</b>: the error and stack trace, device model, Android and app version, a Crashlytics installation ID and your Firebase user ID (never your email). We use them only to fix bugs.</p>
+
+<h2>Maps</h2>
+<p>Trip maps load map tiles from <b>OpenFreeMap</b> (tiles.openfreemap.org, using OpenStreetMap data). Tile requests show your IP address and the map area being drawn. "Open in Google Maps" opens a directions link in Google Maps.</p>
+
+<h2>Other permissions</h2>
+<ul>
+<li><b>Notifications</b> – renewal, service and fill-up reminders, scheduled on the phone.</li>
+<li><b>Internet</b> – sign-in, sync, Drive backup, crash reports and map tiles.</li>
+</ul>
+
+<h2>Who receives data</h2>
+<ul>
+<li>Google, as Firebase Authentication, Cloud Firestore, Firebase Crashlytics, Google Drive (only if you turn it on) and the Android geocoder. See the <a href="https://firebase.google.com/support/privacy">Firebase privacy page</a> and the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</li>
+<li>OpenFreeMap, for map tiles. See <a href="https://openfreemap.org/">openfreemap.org</a>.</li>
+<li>People you share a vehicle with, as described above.</li>
+</ul>
+<p>We do not sell, rent or share your data for advertising. There are no ads and no analytics.</p>
+
+<h2>Keeping and deleting data</h2>
+<ul>
+<li>Your records are kept until you delete them. Deleting a record or a vehicle in the app deletes it from Firestore; deleting a vehicle also deletes all its logs, trips and the files on the phone.</li>
+<li>Crash reports are kept by Crashlytics for up to 90 days.</li>
+<li><b>To delete your account and all its data</b>, email <a href="mailto:stmgroup.india@gmail.com?subject=MyVahan%20account%20deletion">stmgroup.india@gmail.com</a> from the email address you sign in with, with the subject "MyVahan account deletion". We will delete your Firebase account and all your Firestore records within 30 days and confirm by email.</li>
+<li>Uninstalling the app deletes the data on your phone. A Drive backup can be deleted from Google Drive (Settings → Manage apps → MyVahan → Delete hidden app data).</li>
+</ul>
+
+<h2>Security</h2><p>Data is sent over encrypted connections (HTTPS) and stored by Google with encryption at rest.</p>
+<h2>Children</h2><p>The app is meant for vehicle owners aged 18 and over and is not directed at children.</p>
+<h2>Changes</h2><p>If this policy changes, the date above will be updated and the new version posted on this page.</p>
+<h2>Contact and grievances</h2><p>STM Group India – <a href="mailto:stmgroup.india@gmail.com">stmgroup.india@gmail.com</a></p>
+<p class="lg-pagefoot"><a href="../../">STM Group India</a></p>
+
+</main>
+<footer class="lg-foot"><div class="lg-wrap">&copy; 2026 STM TechWorks (STM Group India) · <a href="mailto:stmgroup.india@gmail.com">stmgroup.india@gmail.com</a> · <a href="../../legal/">Privacy &amp; terms</a></div></footer>
+</body></html>

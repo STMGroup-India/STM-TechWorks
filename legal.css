@@ -19,3 +19,4 @@ code{font-size:.9em;background:#f5f7fa;border:1px solid rgba(0,0,0,.08);border-r
 .lg-pagefoot{margin-top:40px;font-size:13px;color:#4a4a6a}
 .lg-foot{border-top:1px solid rgba(0,0,0,.08);padding:22px 0;font-size:13px;color:#4a4a6a}
 @media (max-width:600px){.lg-head nav a:first-child{display:none}h1{font-size:28px}}
+.yt-link{display:flex;align-items:center;gap:14px;text-decoration:none;color:#0a0a1a}.yt-link span{font-size:15px;line-height:1.4}.lg-links{font-weight:600}

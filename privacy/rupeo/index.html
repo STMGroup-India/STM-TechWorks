@@ -7,7 +7,7 @@
 <nav><a href="../../grid-india/">Grid India Motorsports</a><a href="../../legal/">Legal</a></nav></div></header>
 <main class="lg-wrap lg-main">
 
-<h1>Privacy Policy – Rupeo</h1><p class="muted">Last updated: 14 December 2026</p>
+<h1>Privacy Policy – Rupeo</h1><p class="muted">Last updated: 29 December 2026</p>
 <p>Rupeo ("the app") is a personal expense and budget tracker for Android, published by STM Group India ("we"). This policy explains what the app does with your information. In short: your money data is kept on your phone, and we do not run any server that receives it.</p>
 
 <h2>Google sign-in</h2>
@@ -21,19 +21,27 @@
 <h2>Your money data</h2>
 <p>Accounts, categories, budgets, transactions, notes, subscriptions and bills, people and split amounts that you enter are stored in a private database on your phone. They are not uploaded anywhere. Android cloud backup is turned off for the app, so this data is not copied to Google's device backup either.</p>
 
-<h2>Bank SMS (optional, off by default)</h2>
+<h2>Friends and contacts</h2>
+<ul>
+<li>When you add a friend to split bills with, you can type a name and an optional mobile number, or tap <b>Pick from contacts</b>. That opens your phone's own contact picker, and the app receives only the name and number of the one contact you choose. The app does not ask for the contacts permission and cannot read your contact list.</li>
+<li>The name and number are stored only on your phone, and are included in a backup file if you save one.</li>
+<li>If you tap <b>Remind</b> or <b>Invite</b>, the app opens WhatsApp or your phone's share menu with a message filled in. For a WhatsApp reminder, the friend's number and the message text (including the amount) are passed to WhatsApp. Nothing is sent until you send it yourself; the app you choose then handles the message under its own privacy policy.</li>
+</ul>
+
+<h2>Bank SMS (not in the Google Play version)</h2>
+<p><b>The Google Play version of Rupeo has no SMS feature. It does not ask for SMS permissions and cannot read your messages.</b> The points below apply only to test builds that we send directly to invited testers, where the feature is optional and off by default.</p>
 <ul>
 <li>If you turn on <b>More → Auto-track from bank SMS</b>, the app asks for the SMS permissions (<code>READ_SMS</code> and <code>RECEIVE_SMS</code>).</li>
 <li>When you switch it on, the app reads the SMS inbox from the start of the current month once. After that it looks at each new SMS as it arrives.</li>
 <li>Only messages from registered business senders (such as bank or UPI sender IDs) that say money was debited or credited are used. OTPs, offers, reminders, failed payments and personal messages are ignored.</li>
 <li>From a matching message the app keeps only the amount, the payee or payer name, the payment method, the last digits of the account or card if the message shows them, the sender ID and the date. It does not keep the message text.</li>
 <li><b>All SMS processing happens on your phone. No SMS, and no data from an SMS, is sent off the device.</b></li>
-<li>You can turn Auto-track off at any time in the app, or remove the SMS permission in Android Settings.</li>
+<li>You can turn Auto-track off at any time in the app, which also deletes the SMS entries still waiting for review, or remove the SMS permission in Android Settings.</li>
 </ul>
 
 <h2>Other permissions</h2>
 <ul>
-<li><b>Notifications</b> – budget alerts, bill reminders and "what was this payment for?" prompts. These are created on the phone.</li>
+<li><b>Notifications</b> – budget alerts and bill reminders (and, in test builds with Auto-track, "what was this payment for?" prompts). These are created on the phone.</li>
 <li><b>Vibrate</b> – tap feedback.</li>
 <li><b>Fingerprint lock</b> (optional) – uses Android's own fingerprint or screen-lock prompt. The app never sees or stores your fingerprint or PIN.</li>
 <li><b>Internet</b> – used only for Google sign-in and loading your profile photo.</li>
@@ -52,7 +60,7 @@
 <ul>
 <li>Data stays on your phone until you delete it. You can delete single transactions, subscriptions and split entries in the app.</li>
 <li>Signing out removes your Google profile details from the app; your transactions stay on the phone.</li>
-<li>To delete everything, clear the app's storage in Android Settings or uninstall the app. Because we hold no copy, there is nothing left with us to delete.</li>
+<li>To delete everything, use <b>More → Erase all data</b>, clear the app's storage in Android Settings, or uninstall the app. Because we hold no copy, there is nothing left with us to delete.</li>
 <li>Backup files you saved are under your control; delete them where you stored them.</li>
 </ul>
 
